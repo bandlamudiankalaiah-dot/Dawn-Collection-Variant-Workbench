@@ -1,0 +1,6 @@
+{
+  "name": "Dawn Collection Variant Workbench",
+  "description": "Shopify Dawn collection.with-variants template preview, Liquid code generator, and Shopify Admin setup guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
